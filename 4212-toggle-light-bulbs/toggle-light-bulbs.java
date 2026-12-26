@@ -6,7 +6,6 @@ class Solution {
         }
         List<Integer> ans = new ArrayList<>();
         for(int i=0; i<101; i++){
-            System.out.println(i + " : " + b[i]);
             if(b[i]==1)
                 ans.add(i);
         }
